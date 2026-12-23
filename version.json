@@ -1,6 +1,14 @@
 {
-  "versionName": "1.0.1",
-  "versionCode": 2,
-  "apkUrl": "https://github.com/pabolik/account-atlas/releases/download/v1.0.1/account-atlas.apk",
-  "notes": "固定签名、版本号递增；检查更新改为连自己的 GitHub 仓库；去掉原作者更新入口。装前先在旧版导出加密备份。"
+  "version": "1.2.0",
+  "versionName": "1.2.0",
+  "versionCode": 3,
+  "notes": [
+    "软件详情页新增「这个软件给我的账号」：比如 QQ 登录 4399 后 4399 给的账号，可以记下来填密码，并作为新身份挂其他网页",
+    "固定签名、版本号递增，之后更新可直接覆盖安装",
+    "检查更新改为连自己的 GitHub 仓库，不再连原作者",
+    "注意：这一版签名与旧版不同，装前先在旧版导出加密备份，再卸载装新版并导入恢复"
+  ],
+  "url": "https://github.com/pabolik/account-atlas/releases/download/v1.2.0/account-atlas.apk",
+  "apkUrl": "https://github.com/pabolik/account-atlas/releases/download/v1.2.0/account-atlas.apk",
+  "github": "https://github.com/pabolik/account-atlas/releases/latest"
 }
